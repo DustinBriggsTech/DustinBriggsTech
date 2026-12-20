@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hey all, I'm DustinBriggsTech
 
-<!--
-**DustinBriggsTech/DustinBriggsTech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Network engineer. Minimal code, maximal vibes.
 
-Here are some ideas to get you started:
+Hi, I'm a product engineer. Conversational Serbian.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I'm up to:** Exploring open source; Building an open-source library; Learning JavaScript and C++.
+
+**Tech I use:** C#, SQL, TypeScript, React & Node.js, JavaScript & React, Java & Kotlin, Zig, Dart
+
+**A few things about me:** Network engineer · Bash.
+
+**Spoken languages:** Speaks Hebrew & Thai
+
+**Interests:** side projects and type systems
